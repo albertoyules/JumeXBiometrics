@@ -1,0 +1,63 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>JumeXBiometrics</title>
+<meta name="description" content="Sistema de reconocimiento facial en Python para la práctica de Sistemas Biométricos (Universidad de Málaga).">
+<link rel="icon" href="logo.svg" type="image/svg+xml">
+<style>
+  :root { --marino:#0b1f4d; --azul:#2563eb; --cian:#38bdf8; --fondo:#f3f6fc; --texto:#0f1b3d; --suave:#55657f; --borde:#dfe6f3; }
+  * { box-sizing: border-box; }
+  body { margin:0; font-family: system-ui,-apple-system,"Segoe UI",Roboto,sans-serif; background:var(--fondo); color:var(--texto); line-height:1.6; }
+  header { background:linear-gradient(135deg,#06122e,var(--marino) 60%,#12306e); color:#fff; padding:56px 20px; text-align:center; }
+  header img { width:72px; height:72px; }
+  h1 { margin:16px 0 8px; font-size:clamp(2rem,5vw,3rem); }
+  header p { margin:0 auto; max-width:620px; color:#cfe0ff; }
+  main { max-width:960px; margin:0 auto; padding:40px 20px 64px; }
+  h2 { margin:0 0 16px; }
+  .tarjetas { display:grid; grid-template-columns:repeat(auto-fit,minmax(240px,1fr)); gap:16px; margin-bottom:40px; }
+  .tarjeta { background:#fff; border:1px solid var(--borde); border-radius:18px; padding:20px; }
+  .tarjeta h3 { margin:0 0 6px; color:var(--azul); }
+  .tarjeta p { margin:0; color:var(--suave); }
+  figure { margin:0 0 40px; }
+  figure img { width:100%; border-radius:18px; border:1px solid var(--borde); }
+  figcaption { color:var(--suave); font-size:.9rem; margin-top:8px; text-align:center; }
+  .aviso { background:#fffbeb; border:1px solid #fde68a; border-radius:14px; padding:16px 20px; color:#78350f; margin-bottom:40px; }
+  .botones { display:flex; flex-wrap:wrap; gap:12px; }
+  .botones a { background:var(--azul); color:#fff; text-decoration:none; padding:10px 20px; border-radius:12px; font-weight:600; }
+  .botones a.sec { background:#fff; color:var(--azul); border:1px solid var(--borde); }
+  footer { text-align:center; color:var(--suave); font-size:.85rem; padding:0 20px 40px; }
+</style>
+</head>
+<body>
+<header>
+  <img src="logo.svg" alt="Logo de JumeX">
+  <h1>JumeXBiometrics</h1>
+  <p>Sistema de reconocimiento facial en Python para la práctica de <em>Sistemas Biométricos</em>, Grado en Ciberseguridad e IA, Universidad de Málaga.</p>
+</header>
+<main>
+  <h2>Qué hace</h2>
+  <div class="tarjetas">
+    <div class="tarjeta"><h3>Inscribir</h3><p>Guarda a una persona en la base de datos a partir de sus fotos.</p></div>
+    <div class="tarjeta"><h3>Verificar</h3><p>¿Es esta foto de Ana? Compara contra una identidad concreta.</p></div>
+    <div class="tarjeta"><h3>Identificar</h3><p>¿De quién es esta foto? Busca entre todas las personas guardadas.</p></div>
+  </div>
+
+  <figure>
+    <img src="jumex-lens-inicio.png" alt="Pantalla de inicio de JumeX Lens">
+    <figcaption>JumeX Lens, la interfaz web del sistema (captura).</figcaption>
+  </figure>
+
+  <div class="aviso">
+    <strong>Esta página es solo una presentación.</strong> La aplicación real (detector, extractor de caras y base de datos firmada) es un servidor Python que se ejecuta en local con <code>python -m biometria.web</code>, por lo que no corre en Vercel.
+  </div>
+
+  <div class="botones">
+    <a href="https://github.com/Viiktor08/JumeXBiometrics">Repositorio</a>
+    <a class="sec" href="Pr%C3%A1cticas.pdf">Enunciado (PDF)</a>
+  </div>
+</main>
+<footer>JumeXBiometrics · Universidad de Málaga</footer>
+</body>
+</html>
